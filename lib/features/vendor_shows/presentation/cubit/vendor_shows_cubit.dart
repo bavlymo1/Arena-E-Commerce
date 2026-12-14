@@ -77,31 +77,23 @@ final class VendorShowsCubit extends Cubit<VendorShowsState> {
       ),
     );
     try {
-      await _repository.resumeDeletes(state.vendorId);
-      if (isClosed) return;
-      emit(
-        state.copyWith(
-          isResumingDeletes: false,
-          clearResumeDeleteErrorMessage: true,
-        ),
-      );
-    } on UnsupportedError {
-      if (isClosed) return;
-      emit(
-        state.copyWith(
-          isResumingDeletes: false,
-          clearResumeDeleteErrorMessage: true,
-        ),
-      );
-    } catch (_) {
-      if (isClosed) return;
-      emit(
-        state.copyWith(
-          isResumingDeletes: false,
-          resumeDeleteErrorMessage:
-              'Unable to finish pending deletions. Try again.',
-        ),
-      );
+      String? errorMessage;
+      try {
+        await _repository.resumeDeletes(state.vendorId);
+      } on UnsupportedError {
+        // Preview/demo repositories without delete support stay silent.
+      } catch (_) {
+        errorMessage = 'Unable to finish pending deletions. Try again.';
+      }
+      if (!isClosed) {
+        emit(
+          state.copyWith(
+            isResumingDeletes: false,
+            resumeDeleteErrorMessage: errorMessage,
+            clearResumeDeleteErrorMessage: errorMessage == null,
+          ),
+        );
+      }
     } finally {
       _activeResumeFuture = null;
     }

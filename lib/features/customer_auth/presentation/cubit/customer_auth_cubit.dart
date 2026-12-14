@@ -116,29 +116,27 @@ final class CustomerAuthCubit extends Cubit<CustomerAuthState> {
   }
 
   /// Submits email and password to sign in; identity updates arrive via auth stream.
-  Future<void> login(String email, String password) async {
-    if (isClosed || state.busy) return;
-    final validationError = validateEmail(email) ?? validatePassword(password);
-    if (validationError != null) {
-      emit(
-        state.copyWith(
-          status: state.user != null
-              ? CustomerAuthStatus.signedIn
-              : CustomerAuthStatus.signedOut,
-          busy: false,
-          errorMessage: validationError,
-        ),
-      );
-      return;
-    }
-    await _runAuthOperation(
-      () => _repository.login(email.trim(), password),
-      failureMessage: loginErrorMessage,
-    );
-  }
+  Future<void> login(String email, String password) => _submitCredentials(
+    email,
+    password,
+    action: _repository.login,
+    failureMessage: loginErrorMessage,
+  );
 
   /// Submits email and password to register; identity updates arrive via auth stream.
-  Future<void> register(String email, String password) async {
+  Future<void> register(String email, String password) => _submitCredentials(
+    email,
+    password,
+    action: _repository.register,
+    failureMessage: registerErrorMessage,
+  );
+
+  Future<void> _submitCredentials(
+    String email,
+    String password, {
+    required Future<void> Function(String email, String password) action,
+    required String failureMessage,
+  }) async {
     if (isClosed || state.busy) return;
     final validationError = validateEmail(email) ?? validatePassword(password);
     if (validationError != null) {
@@ -154,8 +152,8 @@ final class CustomerAuthCubit extends Cubit<CustomerAuthState> {
       return;
     }
     await _runAuthOperation(
-      () => _repository.register(email.trim(), password),
-      failureMessage: registerErrorMessage,
+      () => action(email.trim(), password),
+      failureMessage: failureMessage,
     );
   }
 
