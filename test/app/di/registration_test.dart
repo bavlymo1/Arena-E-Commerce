@@ -9,7 +9,7 @@ import 'package:e_commerce_project/app/di/vendor_registration.dart';
 import 'package:e_commerce_project/app/startup/app_variant.dart';
 import 'package:e_commerce_project/app/startup/arena_pass_app.dart';
 import 'package:e_commerce_project/app/startup/startup_cubit.dart';
-import 'package:e_commerce_project/app/vendor/vendor_enrolled_app.dart';
+import 'package:e_commerce_project/app/vendor/vendor_app.dart';
 import 'package:e_commerce_project/features/booking/domain/repositories/booking_repository.dart';
 import 'package:e_commerce_project/features/booking/presentation/cubit/booking_cubit.dart';
 import 'package:e_commerce_project/features/booking/presentation/cubit/seat_selection_cubit.dart';

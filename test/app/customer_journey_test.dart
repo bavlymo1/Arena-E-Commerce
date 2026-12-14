@@ -1,6 +1,6 @@
 import '../support/customer_demo_app.dart';
 
-import 'package:e_commerce_project/app/customer/customer_journey_app.dart';
+import 'package:e_commerce_project/app/customer/customer_app.dart';
 
 import '../support/demo_customer_repository.dart';
 

@@ -5,7 +5,6 @@ import 'app/di/vendor_registration.dart';
 import 'app/startup/app_variant.dart';
 import 'app/startup/launch_firebase_app.dart';
 import 'app/vendor/vendor_app.dart';
-import 'app/vendor/vendor_enrolled_app.dart';
 import 'firebase_options_vendor.dart';
 
 /// D01 startup gate: remains false until doctor approves anonymous identity +
