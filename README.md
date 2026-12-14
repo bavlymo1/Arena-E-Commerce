@@ -41,25 +41,23 @@
 
 ## Screenshots
 
-<h3 align="center">Customer App</h3>
+The screenshots follow your light or dark theme. Browse [Customer screenshots](screenshots/customer) or [Vendor screenshots](screenshots/vendor) for both versions.
 
-<div align="center">
+### Customer app
 
-| Discover | Show Details | Seat Selection |
+| Discover shows | Search | Show details | Choose seats |
+| :---: | :---: | :---: | :---: |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/customer/dark/01_discover_shows.png"><img src="screenshots/customer/light/01_discover_shows.png" alt="Customer app - Discover shows" width="190"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/customer/dark/02_show_search.png"><img src="screenshots/customer/light/02_show_search.png" alt="Customer app - Search" width="190"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/customer/dark/03_show_details_sessions.png"><img src="screenshots/customer/light/03_show_details_sessions.png" alt="Customer app - Show details" width="190"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/customer/dark/04_seat_selection.png"><img src="screenshots/customer/light/04_seat_selection.png" alt="Customer app - Choose seats" width="190"></picture> |
+
+### Vendor app
+
+| My shows | Add a show | Poster preview | Show occupancy |
+| :---: | :---: | :---: | :---: |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/vendor/dark/01_my_shows.png"><img src="screenshots/vendor/light/01_my_shows.png" alt="Vendor app - My shows" width="190"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/vendor/dark/02_add_show.png"><img src="screenshots/vendor/light/02_add_show.png" alt="Vendor app - Add a show" width="190"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/vendor/dark/03_poster_preview.png"><img src="screenshots/vendor/light/03_poster_preview.png" alt="Vendor app - Poster preview" width="190"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/vendor/dark/04_show_details_occupancy.png"><img src="screenshots/vendor/light/04_show_details_occupancy.png" alt="Vendor app - Show occupancy" width="190"></picture> |
+
+| Session seat map | Booking updates | Delete confirmation |
 | :---: | :---: | :---: |
-| Coming soon | Coming soon | Coming soon |
-
-</div>
-
-<h3 align="center">Vendor App</h3>
-
-<div align="center">
-
-| My Shows | Add Show | Booking Updates |
-| :---: | :---: | :---: |
-| Coming soon | Coming soon | Coming soon |
-
-</div>
+| <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/vendor/dark/05_seat_map.png"><img src="screenshots/vendor/light/05_seat_map.png" alt="Vendor app - Session seat map" width="190"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/vendor/dark/06_booking_updates.png"><img src="screenshots/vendor/light/06_booking_updates.png" alt="Vendor app - Booking updates" width="190"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/vendor/dark/07_delete_confirmation_dialog.png"><img src="screenshots/vendor/light/07_delete_confirmation_dialog.png" alt="Vendor app - Delete confirmation" width="190"></picture> |
 
 ## Architecture
 
