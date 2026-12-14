@@ -1,5 +1,5 @@
 import 'package:e_commerce_project/app/theme/app_theme.dart';
-import 'package:e_commerce_project/features/vendor_notifications/presentation/widgets/alert_permission_banner.dart';
+import 'package:e_commerce_project/features/vendor_notifications/presentation/screens/vendor_updates_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 

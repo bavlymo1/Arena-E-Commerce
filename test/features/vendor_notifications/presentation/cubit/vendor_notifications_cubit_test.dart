@@ -1,12 +1,9 @@
 import 'dart:async';
 
-import 'package:e_commerce_project/features/vendor_notifications/domain/models/alert_permission.dart';
 import 'package:e_commerce_project/features/vendor_notifications/domain/models/booking_alert.dart';
 import 'package:e_commerce_project/features/vendor_notifications/domain/models/booking_event.dart';
 import 'package:e_commerce_project/features/vendor_notifications/domain/models/notification_watermark.dart';
-import 'package:e_commerce_project/features/vendor_notifications/domain/repositories/booking_events_repository.dart';
-import 'package:e_commerce_project/features/vendor_notifications/domain/repositories/local_alert_presenter.dart';
-import 'package:e_commerce_project/features/vendor_notifications/domain/repositories/watermark_store.dart';
+import 'package:e_commerce_project/features/vendor_notifications/domain/repositories/notification_repositories.dart';
 import 'package:e_commerce_project/features/vendor_notifications/presentation/cubit/vendor_notifications_cubit.dart';
 import 'package:e_commerce_project/features/vendor_notifications/presentation/cubit/vendor_notifications_state.dart';
 import 'package:e_commerce_project/features/vendor_shows/domain/models/session.dart';

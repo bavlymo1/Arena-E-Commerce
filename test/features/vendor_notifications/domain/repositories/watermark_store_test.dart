@@ -1,5 +1,5 @@
 import 'package:e_commerce_project/features/vendor_notifications/domain/models/notification_watermark.dart';
-import 'package:e_commerce_project/features/vendor_notifications/domain/repositories/watermark_store.dart';
+import 'package:e_commerce_project/features/vendor_notifications/domain/repositories/notification_repositories.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {

@@ -1,9 +1,7 @@
 import 'dart:async';
 
 import 'package:e_commerce_project/app/vendor/vendor_app.dart';
-import 'package:e_commerce_project/features/vendor_notifications/domain/repositories/booking_events_repository.dart';
-import 'package:e_commerce_project/features/vendor_notifications/domain/repositories/local_alert_presenter.dart';
-import 'package:e_commerce_project/features/vendor_notifications/domain/repositories/watermark_store.dart';
+import 'package:e_commerce_project/features/vendor_notifications/domain/repositories/notification_repositories.dart';
 import 'package:e_commerce_project/features/vendor_notifications/presentation/cubit/vendor_notifications_cubit.dart';
 import 'package:e_commerce_project/features/vendor_shows/domain/repositories/shows_repository.dart';
 import 'package:e_commerce_project/features/vendor_shows/presentation/adapters/image_picker_show_poster_adapter.dart';

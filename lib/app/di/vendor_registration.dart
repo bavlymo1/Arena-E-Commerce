@@ -8,9 +8,7 @@ import '../../features/vendor_access/presentation/cubit/vendor_access_cubit.dart
 import '../../features/vendor_notifications/data/repositories/firestore_booking_events_repository.dart';
 import '../../features/vendor_notifications/data/repositories/flutter_local_alert_presenter.dart';
 import '../../features/vendor_notifications/data/repositories/shared_preferences_watermark_store.dart';
-import '../../features/vendor_notifications/domain/repositories/booking_events_repository.dart';
-import '../../features/vendor_notifications/domain/repositories/local_alert_presenter.dart';
-import '../../features/vendor_notifications/domain/repositories/watermark_store.dart';
+import '../../features/vendor_notifications/domain/repositories/notification_repositories.dart';
 import '../../features/vendor_notifications/presentation/cubit/vendor_notifications_cubit.dart';
 import '../../features/vendor_shows/data/repositories/firestore_shows_repository.dart';
 import '../../features/vendor_shows/domain/repositories/shows_repository.dart';

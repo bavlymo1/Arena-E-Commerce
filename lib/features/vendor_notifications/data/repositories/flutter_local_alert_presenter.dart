@@ -3,9 +3,8 @@ import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 
-import '../../domain/models/alert_permission.dart';
 import '../../domain/models/booking_alert.dart';
-import '../../domain/repositories/local_alert_presenter.dart';
+import '../../domain/repositories/notification_repositories.dart';
 
 /// Android/OS local notification adapter implementing [LocalAlertPresenter].
 ///

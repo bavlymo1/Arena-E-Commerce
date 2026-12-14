@@ -12,12 +12,9 @@ import 'package:e_commerce_project/features/vendor_access/domain/models/vendor_a
 import 'package:e_commerce_project/features/vendor_access/domain/repositories/vendor_access_repository.dart';
 import 'package:e_commerce_project/features/vendor_access/presentation/cubit/vendor_access_cubit.dart';
 import 'package:e_commerce_project/features/vendor_access/presentation/screens/vendor_access_gate.dart';
-import 'package:e_commerce_project/features/vendor_notifications/domain/models/alert_permission.dart';
 import 'package:e_commerce_project/features/vendor_notifications/domain/models/booking_alert.dart';
 import 'package:e_commerce_project/features/vendor_notifications/domain/models/booking_event.dart';
-import 'package:e_commerce_project/features/vendor_notifications/domain/repositories/booking_events_repository.dart';
-import 'package:e_commerce_project/features/vendor_notifications/domain/repositories/local_alert_presenter.dart';
-import 'package:e_commerce_project/features/vendor_notifications/domain/repositories/watermark_store.dart';
+import 'package:e_commerce_project/features/vendor_notifications/domain/repositories/notification_repositories.dart';
 import 'package:e_commerce_project/features/vendor_notifications/presentation/cubit/vendor_notifications_cubit.dart';
 import 'package:e_commerce_project/features/vendor_notifications/presentation/screens/vendor_updates_screen.dart';
 import 'package:e_commerce_project/features/vendor_shows/domain/models/session.dart';

@@ -4,9 +4,12 @@ import 'package:equatable/equatable.dart';
 
 import '../../../../core/formatting/date_time_formatting.dart';
 import '../../../../shared/seating/seat_numbers.dart';
-import '../../../vendor_shows/domain/models/show.dart';
 import '../../../vendor_shows/domain/models/session.dart';
+import '../../../vendor_shows/domain/models/show.dart';
 import 'booking_event.dart';
+
+/// Runtime permission status for presenting local vendor booking alerts.
+enum AlertPermission { unknown, granted, denied }
 
 /// Immutable notification payload sourced directly from a [BookingEvent].
 final class BookingAlert extends Equatable {

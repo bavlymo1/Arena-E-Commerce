@@ -1,4 +1,21 @@
+import '../models/booking_alert.dart';
+import '../models/booking_event.dart';
 import '../models/notification_watermark.dart';
+
+abstract interface class BookingEventsRepository {
+  /// Descending event time; consumers must not skip unseen catch-up events or
+  /// timestamp ties when advancing a notification watermark.
+  Stream<List<BookingEvent>> watchEvents(String vendorId);
+}
+
+/// Platform boundary for notification permission and local OS alert delivery.
+abstract interface class LocalAlertPresenter {
+  Future<AlertPermission> requestPermission();
+
+  Future<void> showBookingAlert(BookingAlert alert);
+
+  Future<void> showGroupedAlert(int count);
+}
 
 /// Persists vendor notification watermark cursors across app launches.
 abstract interface class WatermarkStore {

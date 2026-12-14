@@ -3,7 +3,7 @@ import 'dart:convert';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../domain/models/notification_watermark.dart';
-import '../../domain/repositories/watermark_store.dart';
+import '../../domain/repositories/notification_repositories.dart';
 
 final class SharedPreferencesWatermarkStore implements WatermarkStore {
   SharedPreferencesWatermarkStore({SharedPreferencesAsync? preferences})

@@ -2,14 +2,11 @@ import 'dart:async';
 
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-import '../../domain/models/alert_permission.dart';
 import '../../domain/models/booking_alert.dart';
 import '../../domain/models/booking_event.dart';
 import '../../domain/models/booking_event_reconciliation.dart';
 import '../../domain/models/notification_watermark.dart';
-import '../../domain/repositories/booking_events_repository.dart';
-import '../../domain/repositories/local_alert_presenter.dart';
-import '../../domain/repositories/watermark_store.dart';
+import '../../domain/repositories/notification_repositories.dart';
 import 'vendor_notifications_state.dart';
 
 /// Streams vendor booking events, persists watermarks, and triggers local alerts.

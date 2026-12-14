@@ -1,6 +1,6 @@
 import 'package:equatable/equatable.dart';
 
-import '../../domain/models/alert_permission.dart';
+import '../../domain/models/booking_alert.dart';
 import '../../domain/models/booking_event.dart';
 
 /// Lifecycle states for the vendor booking updates stream.
