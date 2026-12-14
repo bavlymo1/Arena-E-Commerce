@@ -3,7 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-import '../../../../shared/widgets/arena_busy_button_label.dart';
+import '../../../../shared/widgets/arena_labels.dart';
 import '../../../../shared/widgets/arena_notice_banner.dart';
 import '../cubit/customer_auth_cubit.dart';
 import '../widgets/customer_auth_widgets.dart';

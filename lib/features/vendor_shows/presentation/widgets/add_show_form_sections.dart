@@ -2,8 +2,7 @@ import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
 
-import '../../../../shared/widgets/arena_busy_button_label.dart';
-import '../../../../shared/widgets/arena_icon_label.dart';
+import '../../../../shared/widgets/arena_labels.dart';
 import '../../../../shared/widgets/arena_notice_banner.dart';
 import '../../../../shared/widgets/arena_poster_banner.dart';
 import '../cubit/show_form_state.dart';

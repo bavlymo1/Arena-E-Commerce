@@ -1,14 +1,11 @@
 import 'dart:typed_data';
 
 import 'package:e_commerce_project/app/theme/app_theme.dart';
-import 'package:e_commerce_project/shared/widgets/arena_brand_app_bar_title.dart';
-import 'package:e_commerce_project/shared/widgets/arena_brand_mark.dart';
-import 'package:e_commerce_project/shared/widgets/arena_busy_button_label.dart';
-import 'package:e_commerce_project/shared/widgets/arena_icon_label.dart';
+import 'package:e_commerce_project/shared/widgets/arena_brand.dart';
+import 'package:e_commerce_project/shared/widgets/arena_labels.dart';
 import 'package:e_commerce_project/shared/widgets/arena_loading_view.dart';
 import 'package:e_commerce_project/shared/widgets/arena_notice_banner.dart';
 import 'package:e_commerce_project/shared/widgets/arena_poster_banner.dart';
-import 'package:e_commerce_project/shared/widgets/arena_show_date_row.dart';
 import 'package:e_commerce_project/shared/widgets/arena_status_panel.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';

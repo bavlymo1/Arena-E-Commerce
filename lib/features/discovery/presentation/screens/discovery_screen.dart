@@ -4,10 +4,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../core/formatting/date_time_formatting.dart';
-import '../../../../shared/widgets/arena_brand_app_bar_title.dart';
+import '../../../../shared/widgets/arena_brand.dart';
 import '../../../../shared/widgets/arena_loading_view.dart';
 import '../../../../shared/widgets/arena_poster_banner.dart';
-import '../../../../shared/widgets/arena_show_date_row.dart';
+import '../../../../shared/widgets/arena_labels.dart';
 import '../../../../shared/widgets/arena_status_panel.dart';
 import '../../../vendor_shows/domain/models/show.dart';
 import '../cubit/discovery_cubit.dart';

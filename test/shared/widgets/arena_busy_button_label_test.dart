@@ -1,5 +1,5 @@
 import 'package:e_commerce_project/app/theme/app_theme.dart';
-import 'package:e_commerce_project/shared/widgets/arena_busy_button_label.dart';
+import 'package:e_commerce_project/shared/widgets/arena_labels.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 

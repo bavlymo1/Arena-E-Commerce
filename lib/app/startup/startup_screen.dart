@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-import '../../shared/widgets/arena_brand_app_bar_title.dart';
+import '../../shared/widgets/arena_brand.dart';
 import 'app_variant.dart';
 import 'startup_cubit.dart';
 

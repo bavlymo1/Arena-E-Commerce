@@ -4,10 +4,9 @@ import 'package:flutter/material.dart';
 
 import '../../../../core/formatting/date_time_formatting.dart';
 import '../../../../shared/seating/widgets/seat_map_view.dart';
-import '../../../../shared/widgets/arena_icon_label.dart';
+import '../../../../shared/widgets/arena_labels.dart';
 import '../../../../shared/widgets/arena_notice_banner.dart';
 import '../../../../shared/widgets/arena_poster_banner.dart';
-import '../../../../shared/widgets/arena_show_date_row.dart';
 import '../../domain/models/session.dart';
 import '../../domain/models/show.dart';
 import 'delete_show_dialog.dart';
