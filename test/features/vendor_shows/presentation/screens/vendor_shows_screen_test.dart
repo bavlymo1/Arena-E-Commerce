@@ -2,9 +2,8 @@ import 'dart:async';
 import 'dart:typed_data';
 
 import 'package:e_commerce_project/app/theme/app_theme.dart';
-import 'package:e_commerce_project/features/vendor_shows/domain/models/new_show.dart';
-import 'package:e_commerce_project/features/vendor_shows/domain/models/session.dart';
 import 'package:e_commerce_project/features/vendor_shows/domain/models/show.dart';
+import 'package:e_commerce_project/features/vendor_shows/domain/models/session.dart';
 import 'package:e_commerce_project/features/vendor_shows/domain/repositories/shows_repository.dart';
 import 'package:e_commerce_project/features/vendor_shows/presentation/cubit/vendor_shows_cubit.dart';
 import 'package:e_commerce_project/features/vendor_shows/presentation/screens/vendor_shows_screen.dart';

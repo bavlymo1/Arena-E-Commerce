@@ -2,9 +2,8 @@ import 'dart:async';
 
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-import '../../../vendor_shows/domain/models/new_show.dart';
-import '../../../vendor_shows/domain/models/session.dart';
 import '../../../vendor_shows/domain/models/show.dart';
+import '../../../vendor_shows/domain/models/session.dart';
 import '../../../vendor_shows/domain/repositories/shows_repository.dart';
 import '../../../vendor_shows/domain/services/show_poster_coordination.dart';
 import 'show_details_state.dart';

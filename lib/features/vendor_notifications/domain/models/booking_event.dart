@@ -1,8 +1,8 @@
 import 'package:equatable/equatable.dart';
 
 import '../../../../shared/seating/seat_numbers.dart';
-import '../../../vendor_shows/domain/models/new_show.dart';
-import '../../../vendor_shows/domain/models/session_time.dart';
+import '../../../vendor_shows/domain/models/show.dart';
+import '../../../vendor_shows/domain/models/session.dart';
 
 final class BookingEvent extends Equatable {
   BookingEvent({

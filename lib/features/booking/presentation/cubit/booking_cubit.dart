@@ -1,9 +1,7 @@
 import 'package:equatable/equatable.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-import '../../domain/models/booking_recovery.dart';
-import '../../domain/models/booking_request.dart';
-import '../../domain/models/booking_result.dart';
+import '../../domain/models/booking.dart';
 import '../../domain/repositories/booking_repository.dart';
 
 enum BookingPhase {

@@ -5,9 +5,7 @@ import 'package:e_commerce_project/app/customer/customer_app.dart';
 import '../support/demo_customer_repository.dart';
 
 import 'package:e_commerce_project/features/booking/presentation/cubit/booking_cubit.dart';
-import 'package:e_commerce_project/features/booking/domain/models/booking_request.dart';
-import 'package:e_commerce_project/features/booking/domain/models/booking_result.dart';
-import 'package:e_commerce_project/features/booking/domain/models/booking_recovery.dart';
+import 'package:e_commerce_project/features/booking/domain/models/booking.dart';
 import 'package:e_commerce_project/features/booking/presentation/cubit/seat_selection_cubit.dart';
 import 'package:e_commerce_project/features/booking/presentation/screens/seat_selection_screen.dart';
 import 'package:e_commerce_project/shared/seating/widgets/seat_tile.dart';

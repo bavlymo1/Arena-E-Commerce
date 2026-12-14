@@ -1,9 +1,7 @@
 import 'dart:typed_data';
 
-import 'package:e_commerce_project/features/vendor_shows/domain/models/new_show.dart';
-import 'package:e_commerce_project/features/vendor_shows/domain/models/session.dart';
-import 'package:e_commerce_project/features/vendor_shows/domain/models/session_time.dart';
 import 'package:e_commerce_project/features/vendor_shows/domain/models/show.dart';
+import 'package:e_commerce_project/features/vendor_shows/domain/models/session.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import '../../../../support/fake_shows_repository.dart';

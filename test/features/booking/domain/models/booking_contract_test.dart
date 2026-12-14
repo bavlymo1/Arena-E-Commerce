@@ -1,8 +1,5 @@
 import 'package:e_commerce_project/features/booking/domain/models/booking.dart';
-import 'package:e_commerce_project/features/booking/domain/models/booking_recovery.dart';
-import 'package:e_commerce_project/features/booking/domain/models/booking_request.dart';
-import 'package:e_commerce_project/features/booking/domain/models/booking_result.dart';
-import 'package:e_commerce_project/features/vendor_shows/domain/models/session_time.dart';
+import 'package:e_commerce_project/features/vendor_shows/domain/models/session.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import '../../../../support/fake_booking_repository.dart';

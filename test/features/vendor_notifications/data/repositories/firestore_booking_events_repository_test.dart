@@ -5,7 +5,7 @@ import 'package:e_commerce_project/features/vendor_access/domain/models/vendor_a
 import 'package:e_commerce_project/features/vendor_access/domain/repositories/vendor_access_repository.dart';
 import 'package:e_commerce_project/features/vendor_notifications/data/repositories/firestore_booking_events_repository.dart';
 import 'package:e_commerce_project/features/vendor_notifications/domain/models/booking_event.dart';
-import 'package:e_commerce_project/features/vendor_shows/domain/models/session_time.dart';
+import 'package:e_commerce_project/features/vendor_shows/domain/models/session.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 // ignore_for_file: subtype_of_sealed_class

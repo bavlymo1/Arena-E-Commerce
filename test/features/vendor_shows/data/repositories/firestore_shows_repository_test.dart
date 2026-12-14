@@ -6,10 +6,8 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:e_commerce_project/features/vendor_access/domain/models/vendor_access.dart';
 import 'package:e_commerce_project/features/vendor_access/domain/repositories/vendor_access_repository.dart';
 import 'package:e_commerce_project/features/vendor_shows/data/repositories/firestore_shows_repository.dart';
-import 'package:e_commerce_project/features/vendor_shows/domain/models/new_show.dart';
-import 'package:e_commerce_project/features/vendor_shows/domain/models/session.dart';
-import 'package:e_commerce_project/features/vendor_shows/domain/models/session_time.dart';
 import 'package:e_commerce_project/features/vendor_shows/domain/models/show.dart';
+import 'package:e_commerce_project/features/vendor_shows/domain/models/session.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 // ignore_for_file: subtype_of_sealed_class

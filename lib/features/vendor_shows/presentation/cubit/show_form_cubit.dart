@@ -3,8 +3,8 @@ import 'dart:typed_data';
 
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-import '../../domain/models/new_show.dart';
-import '../../domain/models/session_time.dart';
+import '../../domain/models/show.dart';
+import '../../domain/models/session.dart';
 import '../../domain/repositories/shows_repository.dart';
 import 'show_form_state.dart';
 

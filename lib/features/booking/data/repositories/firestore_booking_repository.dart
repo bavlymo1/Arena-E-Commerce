@@ -4,13 +4,9 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 
 import '../../../vendor_shows/domain/models/session.dart';
-import '../../../vendor_shows/domain/models/session_time.dart';
 import '../../../vendor_shows/domain/models/show.dart';
 import '../../../vendor_shows/domain/repositories/shows_repository.dart';
 import '../../domain/models/booking.dart';
-import '../../domain/models/booking_recovery.dart';
-import '../../domain/models/booking_request.dart';
-import '../../domain/models/booking_result.dart';
 import '../../domain/repositories/booking_repository.dart';
 
 typedef _Snapshot = DocumentSnapshot<Map<String, dynamic>>;

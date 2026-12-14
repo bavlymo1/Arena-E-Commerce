@@ -1,5 +1,5 @@
 import 'package:e_commerce_project/features/vendor_notifications/domain/models/booking_event.dart';
-import 'package:e_commerce_project/features/vendor_shows/domain/models/session_time.dart';
+import 'package:e_commerce_project/features/vendor_shows/domain/models/session.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 BookingEvent event({

@@ -7,7 +7,7 @@ import 'package:e_commerce_project/features/vendor_notifications/domain/reposito
 import 'package:e_commerce_project/features/vendor_notifications/domain/repositories/local_alert_presenter.dart';
 import 'package:e_commerce_project/features/vendor_notifications/presentation/cubit/vendor_notifications_cubit.dart';
 import 'package:e_commerce_project/features/vendor_notifications/presentation/screens/vendor_updates_screen.dart';
-import 'package:e_commerce_project/features/vendor_shows/domain/models/session_time.dart';
+import 'package:e_commerce_project/features/vendor_shows/domain/models/session.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_test/flutter_test.dart';

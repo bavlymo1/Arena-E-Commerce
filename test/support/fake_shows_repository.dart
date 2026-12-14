@@ -1,8 +1,7 @@
 import 'dart:typed_data';
 
-import 'package:e_commerce_project/features/vendor_shows/domain/models/new_show.dart';
-import 'package:e_commerce_project/features/vendor_shows/domain/models/session.dart';
 import 'package:e_commerce_project/features/vendor_shows/domain/models/show.dart';
+import 'package:e_commerce_project/features/vendor_shows/domain/models/session.dart';
 import 'package:e_commerce_project/features/vendor_shows/domain/repositories/shows_repository.dart';
 
 /// Snapshot fixtures and recorded calls, not a Firebase/cache/delete simulator.

@@ -6,9 +6,8 @@ import '../../../../core/formatting/date_time_formatting.dart';
 import '../../../../shared/seating/seat_numbers.dart';
 import '../../../../shared/widgets/arena_notice_banner.dart';
 import '../../../../shared/widgets/arena_poster_banner.dart';
-import '../../domain/models/new_show.dart';
-import '../../domain/models/session.dart';
 import '../../domain/models/show.dart';
+import '../../domain/models/session.dart';
 import 'delete_show_dialog.dart';
 
 /// Returns a bounded `X / capacity booked` summary for a vendor session.

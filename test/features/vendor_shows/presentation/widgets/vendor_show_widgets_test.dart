@@ -3,7 +3,6 @@ import 'dart:ui' show SemanticsAction;
 import 'package:e_commerce_project/app/theme/app_theme.dart';
 import 'package:e_commerce_project/core/formatting/date_time_formatting.dart';
 import 'package:e_commerce_project/features/vendor_shows/domain/models/session.dart';
-import 'package:e_commerce_project/features/vendor_shows/domain/models/session_time.dart';
 import 'package:e_commerce_project/features/vendor_shows/domain/models/show.dart';
 import 'package:e_commerce_project/features/vendor_shows/presentation/widgets/vendor_show_widgets.dart';
 import 'package:e_commerce_project/shared/widgets/arena_poster_banner.dart';

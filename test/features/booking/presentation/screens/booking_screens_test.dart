@@ -2,16 +2,12 @@ import 'dart:async';
 
 import 'package:e_commerce_project/app/theme/app_theme.dart';
 import 'package:e_commerce_project/features/booking/domain/models/booking.dart';
-import 'package:e_commerce_project/features/booking/domain/models/booking_recovery.dart';
-import 'package:e_commerce_project/features/booking/domain/models/booking_request.dart';
-import 'package:e_commerce_project/features/booking/domain/models/booking_result.dart';
 import 'package:e_commerce_project/features/booking/domain/repositories/booking_repository.dart';
 import 'package:e_commerce_project/features/booking/presentation/cubit/booking_cubit.dart';
 import 'package:e_commerce_project/features/booking/presentation/cubit/seat_selection_cubit.dart';
 import 'package:e_commerce_project/features/booking/presentation/screens/booking_result_screen.dart';
 import 'package:e_commerce_project/features/booking/presentation/screens/seat_selection_screen.dart';
 import 'package:e_commerce_project/features/vendor_shows/domain/models/session.dart';
-import 'package:e_commerce_project/features/vendor_shows/domain/models/session_time.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_test/flutter_test.dart';

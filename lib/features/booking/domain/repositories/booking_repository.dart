@@ -1,7 +1,5 @@
 import '../../../vendor_shows/domain/models/session.dart';
-import '../models/booking_recovery.dart';
-import '../models/booking_request.dart';
-import '../models/booking_result.dart';
+import '../models/booking.dart';
 
 abstract interface class BookingRepository {
   Stream<Session?> watchSession(String showId, String sessionId);

@@ -4,7 +4,7 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 
 import '../../../vendor_access/domain/models/vendor_access.dart';
 import '../../../vendor_access/domain/repositories/vendor_access_repository.dart';
-import '../../../vendor_shows/domain/models/session_time.dart';
+import '../../../vendor_shows/domain/models/session.dart';
 import '../../domain/models/booking_event.dart';
 import '../../domain/repositories/booking_events_repository.dart';
 

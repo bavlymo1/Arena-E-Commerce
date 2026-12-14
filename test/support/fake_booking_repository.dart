@@ -1,6 +1,4 @@
-import 'package:e_commerce_project/features/booking/domain/models/booking_recovery.dart';
-import 'package:e_commerce_project/features/booking/domain/models/booking_request.dart';
-import 'package:e_commerce_project/features/booking/domain/models/booking_result.dart';
+import 'package:e_commerce_project/features/booking/domain/models/booking.dart';
 import 'package:e_commerce_project/features/booking/domain/repositories/booking_repository.dart';
 import 'package:e_commerce_project/features/vendor_shows/domain/models/session.dart';
 

@@ -1,8 +1,7 @@
 import 'dart:typed_data';
 
-import '../models/new_show.dart';
-import '../models/session.dart';
 import '../models/show.dart';
+import '../models/session.dart';
 
 abstract interface class ShowsRepository {
   /// Newest first; implementations enforce a positive query limit.

@@ -1,8 +1,7 @@
 import 'dart:typed_data';
 
-import '../models/new_show.dart';
-import '../models/session.dart';
 import '../models/show.dart';
+import '../models/session.dart';
 import '../repositories/shows_repository.dart';
 
 /// Sorts [sessions] chronologically and caps the result to [maxSessions].

@@ -6,7 +6,7 @@ import 'package:e_commerce_project/features/vendor_notifications/data/repositori
 import 'package:e_commerce_project/features/vendor_notifications/domain/models/alert_permission.dart';
 import 'package:e_commerce_project/features/vendor_notifications/domain/models/booking_alert.dart';
 import 'package:e_commerce_project/features/vendor_notifications/domain/models/notification_watermark.dart';
-import 'package:e_commerce_project/features/vendor_shows/domain/models/session_time.dart';
+import 'package:e_commerce_project/features/vendor_shows/domain/models/session.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';

@@ -3,7 +3,6 @@ import 'dart:ui' show SemanticsAction;
 import 'package:e_commerce_project/features/booking/presentation/cubit/seat_selection_cubit.dart';
 import 'package:e_commerce_project/features/booking/presentation/cubit/seat_selection_state.dart';
 import 'package:e_commerce_project/features/vendor_shows/domain/models/session.dart';
-import 'package:e_commerce_project/features/vendor_shows/domain/models/session_time.dart';
 import 'package:e_commerce_project/shared/seating/seat_layout.dart';
 import 'package:e_commerce_project/shared/seating/widgets/seat_legend.dart';
 import 'package:e_commerce_project/shared/seating/widgets/seat_map_view.dart';

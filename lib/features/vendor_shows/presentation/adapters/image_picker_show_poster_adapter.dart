@@ -1,7 +1,7 @@
 import 'package:flutter/foundation.dart';
 import 'package:image_picker/image_picker.dart';
 
-import '../../domain/models/new_show.dart';
+import '../../domain/models/show.dart';
 import '../cubit/show_form_state.dart';
 
 /// Native [ShowPosterPicker] adapter backed by [ImagePicker].

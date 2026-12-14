@@ -7,10 +7,8 @@ import 'package:flutter/foundation.dart';
 import '../../../../shared/seating/seat_numbers.dart';
 import '../../../vendor_access/domain/models/vendor_access.dart';
 import '../../../vendor_access/domain/repositories/vendor_access_repository.dart';
-import '../../domain/models/new_show.dart';
-import '../../domain/models/session.dart';
-import '../../domain/models/session_time.dart';
 import '../../domain/models/show.dart';
+import '../../domain/models/session.dart';
 import '../../domain/repositories/shows_repository.dart';
 
 /// Decodes `(width, height)` pixel dimensions from encoded poster bytes.

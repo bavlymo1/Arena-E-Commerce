@@ -2,7 +2,7 @@ import 'dart:typed_data';
 
 import 'package:equatable/equatable.dart';
 
-import '../../domain/models/new_show.dart';
+import '../../domain/models/show.dart';
 
 /// Image input source for show poster selection.
 enum ShowPosterSource { gallery, camera }
