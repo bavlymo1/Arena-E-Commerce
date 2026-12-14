@@ -4,7 +4,6 @@ import 'package:e_commerce_project/app/router/vendor_router.dart';
 import 'package:e_commerce_project/features/customer_auth/domain/models/app_user.dart';
 import 'package:e_commerce_project/features/customer_auth/domain/repositories/customer_auth_repository.dart';
 import 'package:e_commerce_project/features/customer_auth/presentation/cubit/customer_auth_cubit.dart';
-import 'package:e_commerce_project/features/customer_auth/presentation/cubit/customer_auth_state.dart';
 import 'package:e_commerce_project/features/customer_auth/presentation/screens/account_screen.dart';
 import 'package:e_commerce_project/features/customer_auth/presentation/screens/login_screen.dart';
 import 'package:e_commerce_project/features/vendor_shows/presentation/cubit/vendor_show_details_cubit.dart';

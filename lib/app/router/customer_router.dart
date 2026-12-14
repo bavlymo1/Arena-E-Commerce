@@ -6,7 +6,7 @@ import '../../features/booking/presentation/cubit/booking_cubit.dart';
 import '../../features/booking/presentation/cubit/seat_selection_cubit.dart';
 import '../../features/booking/presentation/screens/booking_result_screen.dart';
 import '../../features/booking/presentation/screens/seat_selection_screen.dart';
-import '../../features/customer_auth/presentation/cubit/customer_auth_state.dart';
+import '../../features/customer_auth/presentation/cubit/customer_auth_cubit.dart';
 import '../../features/customer_auth/presentation/screens/account_screen.dart';
 import '../../features/customer_auth/presentation/screens/login_screen.dart';
 import '../../features/customer_auth/presentation/screens/register_screen.dart';

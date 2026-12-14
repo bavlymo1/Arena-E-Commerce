@@ -8,7 +8,6 @@ import '../../../../shared/widgets/arena_busy_button_label.dart';
 import '../../../../shared/widgets/arena_loading_view.dart';
 import '../../../../shared/widgets/arena_notice_banner.dart';
 import '../cubit/customer_auth_cubit.dart';
-import '../cubit/customer_auth_state.dart';
 
 /// Customer account screen displaying signed-in identity and logout control.
 class AccountScreen extends StatelessWidget {

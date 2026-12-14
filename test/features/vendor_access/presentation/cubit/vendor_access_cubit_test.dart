@@ -3,7 +3,6 @@ import 'dart:async';
 import 'package:e_commerce_project/features/vendor_access/domain/models/vendor_access.dart';
 import 'package:e_commerce_project/features/vendor_access/domain/repositories/vendor_access_repository.dart';
 import 'package:e_commerce_project/features/vendor_access/presentation/cubit/vendor_access_cubit.dart';
-import 'package:e_commerce_project/features/vendor_access/presentation/cubit/vendor_access_state.dart';
 import 'package:e_commerce_project/features/vendor_access/presentation/vendor_access_strings.dart';
 import 'package:flutter_test/flutter_test.dart';
 

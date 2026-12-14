@@ -9,7 +9,6 @@ import '../../features/booking/presentation/cubit/booking_cubit.dart';
 import '../../features/booking/presentation/cubit/seat_selection_cubit.dart';
 import '../../features/customer_auth/domain/repositories/customer_auth_repository.dart';
 import '../../features/customer_auth/presentation/cubit/customer_auth_cubit.dart';
-import '../../features/customer_auth/presentation/cubit/customer_auth_state.dart';
 import '../../features/discovery/presentation/cubit/discovery_cubit.dart';
 import '../../features/discovery/presentation/cubit/show_details_cubit.dart';
 import '../../features/vendor_shows/domain/repositories/shows_repository.dart';

@@ -7,7 +7,6 @@ import '../../../../shared/widgets/arena_icon_label.dart';
 import '../../../../shared/widgets/arena_loading_view.dart';
 import '../../../../shared/widgets/arena_notice_banner.dart';
 import '../cubit/vendor_access_cubit.dart';
-import '../cubit/vendor_access_state.dart';
 import '../vendor_access_strings.dart';
 import '../widgets/vendor_access_widgets.dart';
 import 'vendor_not_enrolled_screen.dart';

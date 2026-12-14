@@ -7,7 +7,6 @@ import '../../../../shared/widgets/arena_brand_app_bar_title.dart';
 import '../../../../shared/widgets/arena_busy_button_label.dart';
 import '../../../../shared/widgets/arena_notice_banner.dart';
 import '../cubit/customer_auth_cubit.dart';
-import '../cubit/customer_auth_state.dart';
 import '../widgets/customer_auth_widgets.dart';
 
 /// Customer email/password sign-in screen consuming [CustomerAuthCubit].

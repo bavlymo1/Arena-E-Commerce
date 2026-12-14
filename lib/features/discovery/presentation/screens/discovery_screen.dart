@@ -11,7 +11,6 @@ import '../../../../shared/widgets/arena_show_date_row.dart';
 import '../../../../shared/widgets/arena_status_panel.dart';
 import '../../../vendor_shows/domain/models/show.dart';
 import '../cubit/discovery_cubit.dart';
-import '../cubit/discovery_state.dart';
 
 class DiscoveryScreen extends StatefulWidget {
   const DiscoveryScreen({
